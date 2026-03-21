@@ -31,3 +31,12 @@ Any path you access on `localhost:3000` (e.g., `/`, `/about`, `/portfolio`) will
 - `http://localhost:3000/` → proxies to `https://ratnesh.framer.website/`
 - `http://localhost:3000/about` → proxies to `https://ratnesh.framer.website/about`
 - `http://localhost:3000/portfolio` → proxies to `https://ratnesh.framer.website/portfolio`
+---
+
+### Links
+
+- 🌐 Blog: https://blog.ratnesh-maurya.com/
+- 💼 Portfolio: https://ratnesh-maurya.com/
+
+[![Blog](https://img.shields.io/badge/Blog-Visit-blue?style=for-the-badge)](https://blog.ratnesh-maurya.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge)](https://ratnesh-maurya.com/)
